@@ -134,6 +134,7 @@ claude code와 codex 모두 모드를 유지하는 기능은 없습니다. [`/mi
 | [`/mineru-help`](./skills/mineru-help/SKILL.md) | mstack이 처음이거나, 어떤 스킬·플레이북·원칙이 맞는지 모를 때. 하려는 일을 먼저 파악하고 그 부분에 답한 뒤, 입력할 프롬프트를 건네줍니다. `/mineru-help`를 직접 입력할 때만 실행됩니다. |
 | [`/in-your-own-words`](./skills/in-your-own-words/SKILL.md) | 에이전트가 작업에 들어가기 전에 목표와 문제를 자기 말로 다시 설명해 주길 원할 때. `/in-your-own-words`를 직접 입력할 때만 실행됩니다. |
 | [`/sharpen`](./skills/sharpen/SKILL.md) | 프롬프트를 보내기 전에 더 길게가 아니라 더 깊게 만들고 싶을 때. 이 스킬은 네 가지를 짚어 줍니다. 최고 전문가라면 요청하지 않은 일까지 무엇을 하는지, 출발점으로 삼을 원재료가 무엇인지, 어떤 방법과 도구를 쓰는지, 결과가 맞는지 확인할 외부 검증이 무엇인지입니다. 다시 쓴 프롬프트를 돌려주는데, 실험으로 가릴 수 있는 선택은 에이전트에게 프로토타입으로 확인하라고 요청하고 제품·취향에 관한 선택은 사용자에게 남겨 둡니다. 작업 자체는 하지 않습니다. `/sharpen`을 직접 입력할 때만 실행됩니다. |
+| [`/reframe`](./skills/reframe/SKILL.md) | 만들고 있는 것의 이름을 몰라서 에이전트에게 명확하게 요청하지 못할 때. 사용자의 파일과 사용자가 쓴 말에서 출발합니다. 설명이 둘 이상의 문제를 가리킬 수 있으면, 그럴 만한 문제 두세 가지를 서로 구별하는 단서와 함께 나열하고 가장 가능성이 높은 것을 고릅니다. 그다음 만드는 결과에 미치는 영향이 큰 순서로 전문 용어 8~12개를 제시합니다. 각 용어에는 그 용어가 가리키는 설명 부분과, 링크를 직접 확인한 실제 프로젝트를 붙입니다. 같은 문제를 다른 이름으로 풀어낸 이웃 분야 두세 곳에서 용어를 빌려 오고, 각 비유가 어디서 맞지 않는지도 짚은 뒤, 새 용어로 사용자의 설명을 다시 씁니다. `/reframe`을 직접 입력할 때만 실행됩니다. |
 | [`/how`](./skills/how/SKILL.md) | 어떤 서브시스템이 어떻게 동작하는지 차근차근 알고 싶을 때. |
 | [`/why`](./skills/why/SKILL.md) | 무언가가 왜 이렇게 만들어졌는지 알고 싶을 때. 코드가 아니라 기록으로 답합니다. 그것을 도입한 커밋과 PR 토론, 이후의 변경마다 남은 기록을 보고, 그 기록이 빈약하면 다른 출처를 찾습니다. 작성자들이 쓴 내용을 인용하고, 자신의 추론은 추론이라고 표시하며, 기록이 답해 주지 않는 부분은 그렇다고 말합니다. |
 | [`/recall`](./skills/recall/SKILL.md) | 작업을 시작하거나 재개하면서 어떤 주제에 대한 최근 맥락을 되살리고 싶을 때. 내 채팅 기록과 공유 기록에서 복원해 간결한 현재 상태 브리핑으로 돌려줍니다. |
@@ -160,7 +161,7 @@ claude code와 codex 모두 모드를 유지하는 기능은 없습니다. [`/mi
 | [`/maintain-verification-skill`](./skills/maintain-verification-skill/SKILL.md) | verify 스킬의 기능 맵이 앱과 어긋났을 때. 소스를 한 번 훑고 실제 앱에서 한 번 확인한 뒤, 증명된 수정만 담아 PR을 최대 한 개 올립니다. |
 | [`/create-formal-verification-skill`](./skills/create-formal-verification-skill/SKILL.md) | 경쟁 조건, 재시도, 상태 머신, 파서, unsafe 코드가 깨지는 경우를 테스트가 잡지 못할 때. 상황에 맞는 도구로 속성 하나를 검증하고, 변경할 때마다 다시 확인하는 프로젝트 전용 스킬을 만듭니다. |
 | [`/maintain-formal-verification-skill`](./skills/maintain-formal-verification-skill/SKILL.md) | 형식 검증이 다루는 코드가 마지막 검증 이후 바뀌었을 때. 모델, 하네스, 속성을 코드에 맞게 고치고 다시 돌립니다. 실패마다 검증이 어긋난 것인지 코드의 버그인지도 알려 줍니다. |
-| [`/statechart`](./skills/statechart/SKILL.md) | 행동을 소유한 사람이 명세를 읽는 대신 눈으로 봐야 할 때. tla+ 모델을 검사해 사용자가 보는 것을 mermaid 상태 차트로 그리고, 규칙을 깨는 상태마다 표시하고 그 상태까지의 가장 짧은 경로를 알려 줍니다. |
+| [`/statechart`](./skills/statechart/SKILL.md) | 행동이나 증명을 소유한 사람이 명세를 읽는 대신 눈으로 봐야 할 때. tla+ 모델이나 lean 4 증명을 검사해 mermaid로 그리고, 규칙을 깨는 지점과 증명되지 않은 구멍마다 표시하고 그곳까지의 가장 짧은 경로를 알려 줍니다. |
 | [`/unslop`](./skills/unslop/SKILL.md) | 글을 다듬을 때. AI 티가 나는 표현을 없앱니다. |
 | [`/bro`](./skills/bro/SKILL.md) | 마지막 메시지를 전문 용어 없이 쉬운 말로 다시 듣고 싶을 때. |
 | [`/technical-writing`](./skills/technical-writing/SKILL.md) | 문서, RFC, readme, PR 설명, 커밋 메시지를 쓸 때 쓰는 계층형 문서 기준(Diátaxis + Google developer style + STE + Global English). |

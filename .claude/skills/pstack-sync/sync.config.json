@@ -5,7 +5,7 @@
     "path": "pstack"
   },
   "headerUrl": "https://github.com/cursor/plugins/blob/main/pstack/",
-  "noHeader": ["package.json", "bun.lock", "bun.lockb"],
+  "noHeader": ["package.json", "bun.lock", "bun.lockb", "facts.json", "report.md"],
   "pathRules": [
     { "pattern": "poteto", "to": "mineru" },
     { "pattern": "(?<![A-Za-z])pstack", "to": "mstack" }
