@@ -1,8 +1,8 @@
 {
   "upstream": "cursor/plugins",
   "path": "pstack",
-  "baseSha": "837719080ab799afe01f1ed142f0feb64a6302bf",
-  "baseDate": "2026-11-30T01:09:48-08:00",
-  "baseVersion": "0.15.49",
-  "syncedAt": "2026-11-30T13:28:56.079Z"
+  "baseSha": "ab87fbc2134ca71833bfb23e44ac4cb398960053",
+  "baseDate": "2026-12-05T14:25:54-08:00",
+  "baseVersion": "0.15.51",
+  "syncedAt": "2026-12-06T02:00:14.450Z"
 }
