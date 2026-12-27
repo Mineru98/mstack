@@ -1,8 +1,7 @@
 ---
 # upstream: https://github.com/cursor/plugins/blob/main/pstack/skills/recall/SKILL.md
 name: recall
-description: "Reconstruct your recent working context from your own chat history, live state, and the shared record (user reports, prior fixes, incidents), then hand back a tight current-state brief. Use for 'recall my work on X', 'catch me up', 'what have I been working on', 'where did I leave off', before starting or resuming work."
-disable-model-invocation: true
+description: "Reconstruct your recent working context from your own chat history, live state, and the shared record (user reports, prior fixes, incidents), then hand back a tight current-state brief. Use for 'recall my work on X', 'catch me up', 'what have I been working on', 'where did I leave off', before starting or resuming work. Also use when the user's designated brief assigns this work; a mention or quote alone is not a request."
 ---
 
 # Recall

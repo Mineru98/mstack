@@ -1,8 +1,7 @@
 ---
 # upstream: https://github.com/cursor/plugins/blob/main/pstack/skills/why/SKILL.md
 name: why
-description: "Use for 'why does X work this way', 'why we picked Y', design rationale, regressions, postmortems, or data-backed thresholds. Returns a cited read on decisions and tradeoffs. Use how for runtime behavior."
-disable-model-invocation: true
+description: "Use for 'why does X work this way', 'why we picked Y', design rationale, regressions, postmortems, or data-backed thresholds. Returns a cited read on decisions and tradeoffs. Use how for runtime behavior. Also use when the user's designated brief assigns this work; a mention or quote alone is not a request."
 ---
 
 # Why

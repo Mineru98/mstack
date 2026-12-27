@@ -1,8 +1,7 @@
 ---
 # upstream: https://github.com/cursor/plugins/blob/main/pstack/skills/reframe/SKILL.md
 name: reframe
-description: "Teach the expert words for what the operator is building, borrow words from neighboring fields that solved the same problem, then rewrite their description with them. Use for /reframe."
-disable-model-invocation: true
+description: "Teach the expert words for what the operator is building, borrow words from neighboring fields that solved the same problem, then rewrite their description with them. Use for /reframe. Also use when the user's designated brief assigns this work; a mention or quote alone is not a request."
 ---
 
 Teach the operator the expert words for what they are building. Start from their own files, code and description, not a summary.
