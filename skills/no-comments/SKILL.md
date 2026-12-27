@@ -1,8 +1,7 @@
 ---
 # upstream: https://github.com/cursor/plugins/blob/main/pstack/skills/no-comments/SKILL.md
 name: no-comments
-description: "Spawn Comment Sicko, fix accepted findings, and offer encodings for claimed constraints."
-disable-model-invocation: true
+description: "Spawn Comment Sicko, fix accepted findings, and offer encodings for claimed constraints. Use when the user or their designated brief assigns this work; a mention or quote alone is not a request."
 ---
 
 # No comments

@@ -1,8 +1,7 @@
 ---
 # upstream: https://github.com/cursor/plugins/blob/main/pstack/skills/reflect/SKILL.md
 name: reflect
-description: Mine the active transcript for durable learnings and route each to a concrete edit on an existing skill. Use when the user says reflect.
-disable-model-invocation: true
+description: Mine the active transcript for durable learnings and route each to a concrete edit on an existing skill. Use when the user says reflect. Also use when the user's designated brief assigns this work; a mention or quote alone is not a request.
 ---
 
 # Reflect

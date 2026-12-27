@@ -1,8 +1,7 @@
 ---
 # upstream: https://github.com/cursor/plugins/blob/main/pstack/skills/sharpen/SKILL.md
 name: sharpen
-description: "Make a task deeper, not bigger, then rewrite the prompt. Use for /sharpen."
-disable-model-invocation: true
+description: "Make a task deeper, not bigger, then rewrite the prompt. Use for /sharpen. Also use when the user's designated brief assigns this work; a mention or quote alone is not a request."
 ---
 
 I want a deeper version of this task, not a bigger one. Before rewriting it, do four things:

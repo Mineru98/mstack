@@ -1,8 +1,7 @@
 ---
 # upstream: https://github.com/cursor/plugins/blob/main/pstack/skills/poteto-help/SKILL.md
 name: mineru-help
-description: Guides users through mstack setup, /mineru-mode, and picking the skill, playbook, or principle for a task. Type /mineru-help with a question.
-disable-model-invocation: true
+description: Guides users through mstack setup, /mineru-mode, and picking the skill, playbook, or principle for a task. Type /mineru-help with a question. Use when the user or their designated brief assigns this work; a mention or quote alone is not a request.
 ---
 
 # Mineru help

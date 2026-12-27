@@ -24,7 +24,7 @@ When you're stuck, or can't tell which skill fits, type [`/mineru-help`](../../s
 /mineru-help which skill should i use to review this branch?
 ```
 
-It answers, hands you a prompt to send, and links the skill or guide page the answer came from. It doesn't start the work, because a mstack run spends real tokens, so you send the prompt when you're ready. It runs only when you type it.
+It answers, hands you a prompt to send, and links the skill or guide page the answer came from. It doesn't start the work, because a mstack run spends real tokens, so you send the prompt when you're ready. Besides typing the command, you can assign it in a brief you give the agent to work from, and the agent may pick it up from there.
 
 ## If you only remember one thing
 
